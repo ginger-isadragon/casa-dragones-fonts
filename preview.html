@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Dragones Fonts — Preview</title>
+<style>
+  @font-face {
+    font-family: 'EngraversGothic';
+    font-style: normal;
+    font-weight: 400;
+    src: url('EngraversGothic.woff2') format('woff2'),
+         url('EngraversGothic.woff') format('woff'),
+         url('EngraversGothic.ttf') format('truetype');
+  }
+  @font-face {
+    font-family: 'EngraversGothic';
+    font-style: normal;
+    font-weight: 700;
+    src: url('EngraversGothic-Bold.woff2') format('woff2'),
+         url('EngraversGothic-Bold.woff') format('woff'),
+         url('EngraversGothic-Bold.ttf') format('truetype');
+  }
+  @font-face {
+    font-family: 'EngraversGothicBT';
+    font-style: normal;
+    font-weight: 400;
+    src: url('EngraversGothicBT-Regular.woff') format('woff');
+  }
+
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1.5rem 4rem;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #faf9f7;
+    color: #1a1a1a;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  header { border-bottom: 1px solid #e2ded7; padding-bottom: 1.5rem; margin-bottom: 2.5rem; }
+  h1 { font-size: 1.25rem; margin: 0 0 .25rem; letter-spacing: .01em; }
+  header p { margin: 0; color: #7a756c; font-size: .9rem; }
+
+  .specimen { padding: 2rem 0; border-bottom: 1px solid #ece8e1; }
+  .specimen:last-child { border-bottom: 0; }
+  .label {
+    font-size: .7rem; text-transform: uppercase; letter-spacing: .12em;
+    color: #a49d90; margin-bottom: 1rem; font-weight: 600;
+  }
+  .eg { font-family: 'EngraversGothic', serif; }
+  .eg-bold { font-family: 'EngraversGothic', serif; font-weight: 700; }
+  .egbt { font-family: 'EngraversGothicBT', serif; }
+
+  .alpha { font-size: 2.6rem; line-height: 1.15; margin: 0 0 .6rem; word-break: break-word; }
+  .pangram { font-size: 1.5rem; margin: 0 0 1rem; }
+  .sizes p { margin: .15rem 0; }
+  .s12 { font-size: 12px; } .s16 { font-size: 16px; } .s24 { font-size: 24px; }
+  .s36 { font-size: 36px; } .s54 { font-size: 54px; }
+
+  footer { margin-top: 3rem; font-size: .8rem; color: #a49d90; }
+
+  @media (prefers-color-scheme: dark) {
+    body { background: #16140f; color: #f2eee6; }
+    header { border-color: #33302a; }
+    header p, .label, footer { color: #8a8377; }
+    .specimen { border-color: #2a2721; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Casa Dragones Fonts</h1>
+    <p>EngraversGothic · Regular / Bold — preview de especímenes</p>
+  </header>
+
+  <section class="specimen">
+    <div class="label">EngraversGothic — Regular</div>
+    <p class="alpha eg">ABCDEFGHIJKLM<br>NOPQRSTUVWXYZ<br>1234567890</p>
+    <p class="pangram eg">The quick brown fox jumps over the lazy dog</p>
+    <div class="sizes eg">
+      <p class="s54">Casa Dragones</p>
+      <p class="s36">Casa Dragones</p>
+      <p class="s24">Casa Dragones 24px</p>
+      <p class="s16">Casa Dragones 16px — El veloz murciélago hindú comía feliz.</p>
+      <p class="s12">Casa Dragones 12px — El veloz murciélago hindú comía feliz cardillo y kiwi.</p>
+    </div>
+  </section>
+
+  <section class="specimen">
+    <div class="label">EngraversGothic — Bold</div>
+    <p class="alpha eg-bold">ABCDEFGHIJKLM<br>NOPQRSTUVWXYZ<br>1234567890</p>
+    <p class="pangram eg-bold">The quick brown fox jumps over the lazy dog</p>
+    <div class="sizes eg-bold">
+      <p class="s54">Casa Dragones</p>
+      <p class="s36">Casa Dragones</p>
+      <p class="s24">Casa Dragones 24px</p>
+      <p class="s16">Casa Dragones 16px — El veloz murciélago hindú comía feliz.</p>
+    </div>
+  </section>
+
+  <section class="specimen">
+    <div class="label">EngraversGothicBT — Regular</div>
+    <p class="alpha egbt">ABCDEFGHIJKLM<br>NOPQRSTUVWXYZ<br>1234567890</p>
+    <p class="pangram egbt">The quick brown fox jumps over the lazy dog</p>
+    <div class="sizes egbt">
+      <p class="s36">Casa Dragones</p>
+      <p class="s24">Casa Dragones 24px</p>
+      <p class="s16">Casa Dragones 16px</p>
+    </div>
+  </section>
+
+  <footer>
+    Abre este archivo servido junto a las fuentes (repo clonado, GitHub Pages o CDN).
+    Si lo ves con la fuente del sistema, las rutas relativas a los archivos no están resolviendo.
+  </footer>
+</div>
+</body>
+</html>
